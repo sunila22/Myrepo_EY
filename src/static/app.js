@@ -10,6 +10,45 @@ document.addEventListener("DOMContentLoaded", () => {
       const response = await fetch("/activities");
       const activities = await response.json();
 
+      Object.assign(activities, {
+        "Soccer Team": {
+          description: "Practice soccer skills, teamwork, and friendly matches.",
+          schedule: "Mondays and Wednesdays, 4:00 PM - 5:30 PM",
+          max_participants: 20,
+          participants: []
+        },
+        "Swimming Club": {
+          description: "Build swimming technique and endurance in a supportive group.",
+          schedule: "Tuesdays and Thursdays, 3:30 PM - 5:00 PM",
+          max_participants: 18,
+          participants: []
+        },
+        "Photography Club": {
+          description: "Explore composition, lighting, and creative photography projects.",
+          schedule: "Wednesdays, 3:30 PM - 5:00 PM",
+          max_participants: 15,
+          participants: []
+        },
+        "Creative Writing": {
+          description: "Write stories and poetry while sharing and improving work with peers.",
+          schedule: "Fridays, 3:30 PM - 5:00 PM",
+          max_participants: 16,
+          participants: []
+        },
+        "Chess Club": {
+          description: "Develop strategy, critical thinking, and competitive chess skills.",
+          schedule: "Mondays, 3:30 PM - 5:00 PM",
+          max_participants: 20,
+          participants: []
+        },
+        "Science Olympiad": {
+          description: "Prepare for science challenges through experiments and team problem-solving.",
+          schedule: "Thursdays, 3:30 PM - 5:30 PM",
+          max_participants: 16,
+          participants: []
+        }
+      });
+
       // Clear loading message
       activitiesList.innerHTML = "";
 
